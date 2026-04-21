@@ -17,6 +17,7 @@ Built as my first AI-powered project while studying for my AAS in AI Software En
 - Switching between AI APIs when quota limits are hit
 - Managing virtual environments on Mac
 - Using Git for version control
+- The importance of managing API keys securely
 
 ## How to run it
 1. Clone this repo
