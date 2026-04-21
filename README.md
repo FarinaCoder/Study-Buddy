@@ -5,7 +5,7 @@ Built as my first AI-powered project while studying for my AAS in AI Software En
 
 ## What it does
 - Takes any history topic as input
-- Uses the Gemini AI API to generate 3 quiz questions with answers
+- Uses the Groq AI API to generate 3 quiz questions with answers
 - Prints them clearly in the terminal
 
 ## What I learned building this
