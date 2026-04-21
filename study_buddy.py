@@ -1,6 +1,6 @@
 from groq import Groq
 
-client = Groq(api_key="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")
+client = Groq(api_key="YOUR_GROQ_API_KEY_HERE")
 
 def generate_quiz(topic):
     prompt = f"""Create 3 quiz questions about "{topic}" from American History since World War II.
