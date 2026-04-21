@@ -14,15 +14,20 @@ Built as my first AI-powered project while studying for my AAS in AI Software En
 - Making API calls to an AI model
 - Reading and debugging error messages
 - Working with environment variables and API keys
+- Switching between AI APIs when quota limits are hit
+- Managing virtual environments on Mac
+- Using Git for version control
 
 ## How to run it
 1. Clone this repo
 2. Create a virtual environment: `python3 -m venv .venv`
 3. Activate it: `source .venv/bin/activate`
-4. Install dependencies: `pip install google-genai`
-5. Add your Gemini API key to the script
-6. Run: `python3 study_buddy.py`
-
+4. Install dependencies: `pip install groq`
+5. Get a free API key at console.groq.com
+6. Replace YOUR_GROQ_API_KEY_HERE in the script with your key
+7. Run: `python3 study_buddy.py`
+   
 ## Built with
 - Python 3.14
-- Google Gemini API
+- Groq API
+- LLaMA 3.3 70B model
